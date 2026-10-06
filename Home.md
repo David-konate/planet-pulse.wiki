@@ -13,9 +13,9 @@ This project is commandited by **PlanetPulse** a startup company specialized in 
 | [Git Workflow](Git-Workflow) | |
 | [Definition‐of‐Ready‐and‐Done](Definition‐of‐Ready‐and‐Done) | |
 | [Estimation](Estimation) | |
-| [Design-documentation](Design documentation) | |
-| [Team-workflow](Team workflow) | |
-| [Test-strategy](Test strategy) | |
+| [Design-documentation](Design-documentation) | |
+| [Team-workflow](Team-workflow) | |
+| [Test-strategy](Test-strategy) | |
  
 ## Team and contacts
  
