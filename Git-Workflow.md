@@ -4,9 +4,15 @@
  
 We have three branches, the Main, the Develop and the Integration branchs. Those are permanent branches.
 
-- `main`: stable version (delivery / demo). **Protected**.
-- `develop`: It's where we do regroup daily, all team work. **it's where we do start a new branch and where it does merged.** 
-- `integration`: preparation of VPS deployment **Protected**.
+| Branch | Use |
+|---|---|
+| `develop` | Daily work. Push often. |
+| `integration` | Staging. We merge `develop` into it when we deploy to staging. |
+| `main` | Finished features that could go to production. We merge `integration` into it. |
+
+```
+feature branch -> develop -> integration -> main
+```
 
 **Rules:**
 -  No direct commits on `main` or `develop` or `integration`.
@@ -22,8 +28,9 @@ bugfix/*: For fixes to the integration branch
 
 ### How do we name them on the git?
 
-We do name like this for example: feature/#12-task
-As we can see, it's taking the order of what we do on those branches, then a / and after that, we put the number of the issue from the Projects, and the name of task. 
+For each ticket, we work on a short branch made from `develop`:
+`feature/<ticket>-<short-name>`, for example `feature/38-add-indicator-values`.
+As we can see, it's taking the order of what we do on those branches, then a / and after that, we put the number of the issue from the Projects, and the name of the task. 
 
 - kebab-case only.
 - no spaces, no accents.
@@ -46,6 +53,7 @@ Allowed types:
   docs - documentation.
   test - tests.
   save - intention or session end.
+  chore - Config, scripts, build
 ```
 
 **Examples:**
@@ -59,8 +67,8 @@ Allowed types:
 **Rules:**
 
     1 commit = 1 intention.
-    clear and concise message.
-    written in English.
+    clear and concise message (under 72 characters).
+    written in English, use the imperative.
     avoid update, test, wip, final.
  
 ## Pull requests
@@ -89,4 +97,8 @@ All changes must be merged via a Pull Request into developp.
 - no sensitive files are committed (.env, secrets).
 
 **Rules**
+
 - We don't merge directely, we do that from a Pull Request: for every branches as we encourage the code review with everyone.
+- Never commit secrets or generated files
+- Never rewrite shared history
+- Pull before you push.
