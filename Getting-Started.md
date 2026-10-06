@@ -22,9 +22,7 @@ cd planet-pulse
 ```
 
 ## Environment variables
- 
-> TODO: Which variables are needed, and where does a newcomer get the values? (Never paste secrets here.)
- 
+
 | Variable | Purpose | Where to get it |
 |----------|---------|-----------------|
 | API REST Countries | Token API to get the countries | [[API COUNTRIES](https://restcountries.com/apis/countries)] |
