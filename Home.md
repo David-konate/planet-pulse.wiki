@@ -53,7 +53,7 @@ cd planet-pulse
  
 | Variable | Purpose | Where to get it |
 |----------|---------|-----------------|
-| | | |
+| API REST Countries | Token API to get the countries | [[API COUNTRIES](https://restcountries.com/apis/countries)] |
  
 ## Common problems
  
