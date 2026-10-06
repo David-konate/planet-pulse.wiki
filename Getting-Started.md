@@ -1,4 +1,4 @@
-# Page: Getting Started
+# Getting Started
  
 ## Prerequisites
  
