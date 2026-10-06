@@ -1,15 +1,5 @@
 # Getting Started
- 
-## Prerequisites
-
-| langage/software | Version | Where to get it |
-|----------|---------|-----------------|
- | Java | 25 | |
- | Intellij | 2026.1.4 | | 
- | PostgreSQL | 18 | |
- | Studio visual code | 1.140 | |
- | Postman | 12.31.2 | |
- 
+  
 ## Installation
  
 You must clone the repository 
@@ -40,7 +30,7 @@ idea64.exe .
 | psql-user | user connexion for the localhost and for the deployment | You must know it from your psql ! |
 | psql-password | password connexion for the localhost and for the deployment | You must know it from your psql ! |
  
-## Common problems
+<!----- ## Common problems
  
-<!---- > TODO: What blocked you during your own setup? That is exactly what belongs here. ------>
+> TODO: What blocked you during your own setup? That is exactly what belongs here. ------>
  
