@@ -1,4 +1,4 @@
-# Page: Project documentation
+# Project documentation
  
 ## What is this project?
  
