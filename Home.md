@@ -8,7 +8,7 @@ This project is commandited by **PlanetPulse** a startup company specialized in 
  
 | Page | What you will find |
 |------|--------------------|
-| [Definition of ready and done](Definition of ready and done) | |
+| [Definition‐of‐Ready‐and‐Done](Definition‐of‐Ready‐and‐Done) | |
 | [Getting Started](Getting-Started) | |
 | [Tech Stack and Tools](Tech-Stack-and-Tools) | |
 | [Git Workflow](Git-Workflow) | |
