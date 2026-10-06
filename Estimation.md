@@ -1,7 +1,7 @@
 # Estimation
 
-We use **planning poker**. The estimate shows how **complex** a ticket is compared to others. It is not a number of days.
-Everyone participates to the estimation, in every beginning of the sprint/scrum/????
+We use **[Planning Poker](https://en.wikipedia.org/wiki/Planning_poker)**. The estimate shows how **complex** a ticket is compared to others. It is not a number of days.
+Everyone participates to the estimation, in every beginning of the sprint/scrum
 
 ## Scale
 
