@@ -25,4 +25,4 @@ This project is commandited by **PlanetPulse** a startup company specialized in 
 | David Konaté | Developper | DavidGPT |
 | Samba Sissoko | Developper | | 
 | Hélène Tan | Developper | | 
-|Dominga Tasayco Chavesta | Developper | |
+| Dominga Tasayco Chavesta | Developper | |
