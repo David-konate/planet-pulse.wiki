@@ -12,7 +12,7 @@ This project is commandited by **PlanetPulse** a startup company specialized in 
 | [Tech Stack and Tools](Tech-Stack-and-Tools) | |
 | [Git Workflow](Git-Workflow) | |
 | [Definition‐of‐Ready‐and‐Done](Definition‐of‐Ready‐and‐Done) | |
-
+| [Estimation](Estimation) | |
  
 ## Team and contacts
  
