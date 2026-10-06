@@ -11,11 +11,14 @@ git clone git@github.com:David-konate/planet-pulse.git
 #verify si the project is here
 ls
 
-#go to the project
-cd planet-pulse
+#go to the project front
+cd planet-pulse-front
 
 #open the project with VSC
 code .
+
+#go to the project back
+cd planet-pulse-back
 
 #open the project with Intellij
 idea64.exe .
