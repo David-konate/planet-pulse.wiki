@@ -2,15 +2,6 @@
 
 We design one feature at a time, after the PO confirms the rules and before any code. The trainer approves each design.
 
-## Global documents
-
-| Document | Link |
-|---|---|
-| Graphic chart | TODO |
-| Zonings | TODO |
-| Site map | TODO |
-| Global MCD and MLD | TODO |
-| Data dictionary | TODO |
 
 ## By feature
 
