@@ -11,6 +11,7 @@
  | PostgreSQL | 18 | |
  | Studio visual code | 1.140 | |
  | Postman | 12.31.2 | |
+ | Looping | 4.1 | |
 
 ## Stack
 
