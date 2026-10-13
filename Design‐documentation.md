@@ -17,6 +17,7 @@ We design one feature at a time, after the PO confirms the rules and before any 
 ## 1. Visual Identity
 
 PlanetPulse's visual identity is inspired by nature, environmental sustainability, and technology. The design should be modern, consistent, and user-friendly.
+
 <img width="582" height="323" alt="visual-identity" src="https://github.com/user-attachments/assets/df66e6aa-63f9-45c4-833c-8f724575277d" />
 
 
