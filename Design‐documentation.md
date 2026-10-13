@@ -31,10 +31,13 @@ PlanetPulse's visual identity is inspired by nature, environmental sustainabilit
 | Background color | Page backgrounds             | #TODO    |
 | Text color       | Main text and headings       | #TODO    |
 
+
  <img width="658" height="358" alt="color-palette" src="https://github.com/user-attachments/assets/6dfd805d-9f7a-4230-b06e-04624aa32c89" />
 
 ## 3. Typography
+
 <img width="623" height="323" alt="police" src="https://github.com/user-attachments/assets/3282558f-9673-4aff-811a-6693c6d41655" />
+
 Typography must ensure readability and consistency throughout the application.
 
 - **Headings:** Clearly distinguish page titles and section headings.
@@ -64,9 +67,14 @@ All interface components should follow consistent visual rules.
 
 The development team should apply these guidelines consistently across the application to maintain a coherent visual identity and user experience.
 
-# Zoning and Wireframes use the shared design tool
+# Zoning and Wireframes 
+
+ Use the shared design tool
+
 [excalidraw](https://excalidraw.com/#room=fe8fa5e8f81d54724614,ufESVd8FA-ucW9j2qA8G4A).
+
  ### Header
+
 <img width="404" height="109" alt="header" src="https://github.com/user-attachments/assets/a7f5ff67-744d-4540-9ebc-92f14799192f" />
 
  ### List of Countries
