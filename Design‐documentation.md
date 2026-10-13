@@ -21,6 +21,12 @@ We design one feature at a time, after the PO confirms the rules and before any 
  ### List of Countries
 <img width="350" height="352" alt="List-of-countries (2)" src="https://github.com/user-attachments/assets/b35585c3-1dd8-40f0-b8ba-fe182e07d3e5" />
 
+
+### Add indicator
+
+<img width="692" height="607" alt="wireframe" src="https://github.com/user-attachments/assets/b502512e-c2cb-4d04-a260-ada6b118d3fc" />
+
+
 - Tables and columns are, in English, in `snake_case`.
 - Each feature adds its entities to the global model and does not redefine another ticket's entities.
 - We write down and justify every decision.
