@@ -12,9 +12,57 @@ We design one feature at a time, after the PO confirms the rules and before any 
 | Create monitoring note | TODO | TODO | TODO | TODO | TODO | TODO |
 | Add indicator values | TODO | TODO | TODO | TODO | TODO | TODO |
 
-## Conventions
+#  Graphic Design Guidelines
 
-- Zoning and Wireframes use the shared design tool ([excalidraw](https://excalidraw.com/#room=fe8fa5e8f81d54724614,ufESVd8FA-ucW9j2qA8G4A).
+## 1. Visual Identity
+
+PlanetPulse's visual identity is inspired by nature, environmental sustainability, and technology. The design should be modern, consistent, and user-friendly.
+
+## 2. Color Palette
+
+| Color            | Purpose                      | HEX Code |
+|------------------|------------------------------|----------|
+| Primary color    | Main interface elements      | #TODO    |
+| Secondary color  | Supporting elements          | #TODO    |
+| Accent color     | Highlights and important actions | #TODO |
+| Background color | Page backgrounds             | #TODO    |
+| Text color       | Main text and headings       | #TODO    |
+
+> Replace the placeholder HEX codes with the actual colors selected by the team.
+
+## 3. Typography
+
+Typography must ensure readability and consistency throughout the application.
+
+- **Headings:** Clearly distinguish page titles and section headings.
+- **Body text:** Use a readable font with comfortable spacing.
+- **Data and indicators:** Display numerical information clearly and consistently.
+
+## 4. UI Components
+
+All interface components should follow consistent visual rules.
+
+- **Buttons:** Use consistent styles according to their purpose.
+- **Forms:** Provide clear labels and accessible input fields.
+- **Cards:** Organize country information and environmental indicators.
+- **Icons:** Use a consistent icon style with recognizable symbols.
+- **Navigation:** Keep navigation simple and predictable.
+
+## 5. Design Principles
+
+- Maintain consistency across all application pages.
+- Use the defined color palette and typography.
+- Ensure sufficient contrast between text and backgrounds.
+- Prioritize readability and accessibility.
+- Design responsive interfaces for different screen sizes.
+- Present environmental data in a clear and understandable way.
+
+## 6. Implementation
+
+The development team should apply these guidelines consistently across the application to maintain a coherent visual identity and user experience.
+
+# Zoning and Wireframes use the shared design tool
+[excalidraw](https://excalidraw.com/#room=fe8fa5e8f81d54724614,ufESVd8FA-ucW9j2qA8G4A).
  ### Header
 <img width="404" height="109" alt="header" src="https://github.com/user-attachments/assets/a7f5ff67-744d-4540-9ebc-92f14799192f" />
 
