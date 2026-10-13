@@ -17,6 +17,8 @@ We design one feature at a time, after the PO confirms the rules and before any 
 ## 1. Visual Identity
 
 PlanetPulse's visual identity is inspired by nature, environmental sustainability, and technology. The design should be modern, consistent, and user-friendly.
+<img width="582" height="323" alt="visual-identity" src="https://github.com/user-attachments/assets/df66e6aa-63f9-45c4-833c-8f724575277d" />
+
 
 ## 2. Color Palette
 
@@ -28,10 +30,10 @@ PlanetPulse's visual identity is inspired by nature, environmental sustainabilit
 | Background color | Page backgrounds             | #TODO    |
 | Text color       | Main text and headings       | #TODO    |
 
-> Replace the placeholder HEX codes with the actual colors selected by the team.
+ <img width="658" height="358" alt="color-palette" src="https://github.com/user-attachments/assets/6dfd805d-9f7a-4230-b06e-04624aa32c89" />
 
 ## 3. Typography
-
+<img width="623" height="323" alt="police" src="https://github.com/user-attachments/assets/3282558f-9673-4aff-811a-6693c6d41655" />
 Typography must ensure readability and consistency throughout the application.
 
 - **Headings:** Clearly distinguish page titles and section headings.
