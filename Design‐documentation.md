@@ -18,6 +18,9 @@ We design one feature at a time, after the PO confirms the rules and before any 
  ## Header
 <img width="404" height="109" alt="header" src="https://github.com/user-attachments/assets/e3810fd4-5a25-4e7f-97b6-cb985fc4f8ee" />
 
+## Add indicator
+<img width="692" height="607" alt="wireframe" src="https://github.com/user-attachments/assets/80287b7f-bce4-4a8e-8e60-44b8ce2be766" />
+
 
 - Tables and columns are, in English, in `snake_case`.
 - Each feature adds its entities to the global model and does not redefine another ticket's entities.
