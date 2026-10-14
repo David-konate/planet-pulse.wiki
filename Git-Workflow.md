@@ -58,11 +58,11 @@ Allowed types:
 
 **Examples:**
 
-- `feat:` add hero landing section.
-- `fix:` correct svg aria-label.
-- `style:` improve about animation.
-- `docs:` document git workflow.
-- `save:` end of the day, saving header and navbar section.
+- `feat -` #ticket-number/add hero landing section.
+- `fix -` #ticket-number/correct svg aria-label.
+- `style -` #ticket-number/improve about animation.
+- `docs -` #ticket-number/document git workflow.
+- `save -` #ticket-number/end of the day, saving header and navbar section.
 
 **Rules:**
 
