@@ -129,7 +129,7 @@ CREATE TABLE t_subregions(
 CREATE TABLE t_countries(
    iso_code_alpha_2 CHAR(2),
    country_name VARCHAR(50) NOT NULL,
-   flag_url CHAR(45) NOT NULL,
+   flag_url VARCHAR(45) NOT NULL,
    area_kilometers DECIMAL(10,2) NOT NULL CHECK (area_kilometers > 0),
    population INT NOT NULL CHECK (population > 0),
    subregion VARCHAR(30) NOT NULL,
@@ -150,7 +150,7 @@ CREATE TABLE t_countries(
 | `t_subregions` | `region` | / | VARCHAR(10) | FK, NOT NULL | Region the subregion belongs to | 1,1 cardinality |
 | `t_countries` | `iso_code_alpha_2` | `codes.alpha_2` | CHAR(2) | PK | ISO 3166-1 alpha-2 code | Fixed length guaranteed by the standard |
 | `t_countries` | `country_name` | `names.common` | VARCHAR(50) | NOT NULL, UNIQUE | Common name in English | Max measured: 44 characters (Saint Helena, Ascension and Tristan da Cunha); no duplicate |
-| `t_countries` | `flag_url` | `flag.url_svg` | CHAR(45) | NOT NULL | URL of the SVG flag | All 254 URLs measured at 45 characters. Observation, not a guarantee: if the provider changes its format, the insertion fails and the problem is detected immediately |
+| `t_countries` | `flag_url` | `flag.url_svg` | VARCHAR(45) | NOT NULL | URL of the SVG flag | All 254 URLs measured at 45 characters. Observation, not a guarantee: if the provider changes its format, the insertion fails and the problem is detected immediately |
 | `t_countries` | `area_kilometers` | `area.kilometers` | DECIMAL(10,2) | NOT NULL, CHECK > 0 | Area in km² | Max: 17,098,242 (Russia, 8 digits before the decimal point); min: 0.44 (Vatican City); a country always has a positive area |
 | `t_countries` | `population` | `population` | INT | NOT NULL, CHECK > 0 | Number of inhabitants | Max: 1,429,404,000 (India), within the INT limit of 2,147,483,647; a population of 0 is inconsistent (PO decision) |
 | `t_countries` | `subregion` | `subregion` | VARCHAR(30) | FK, NOT NULL | Subregion the country is located in | 1,1 cardinality |
