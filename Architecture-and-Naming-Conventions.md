@@ -189,7 +189,6 @@ JavaScript modules should use clear, descriptive names that reflect their respon
 | CSS files | kebab-case | `countries-page.css` |
 | CSS classes | kebab-case | `.country-card` |
 | HTML IDs | kebab-case | `country-list` |
-| Custom element names | lowercase with a hyphen | `<nav-bar>` |
  
 CSS class names should describe the component or element they represent rather than its visual appearance alone.
  
