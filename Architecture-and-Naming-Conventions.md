@@ -9,8 +9,8 @@ PlanetPulse is organized into three main parts: the frontend, the backend, and t
 ```text
 planetpulse/
 ├── backend/
-├── frontend/
 ├── database/
+├── frontend/
 ├── README.md
 └── .gitignore
 ```
@@ -187,7 +187,7 @@ JavaScript modules should use clear, descriptive names that reflect their respon
 |---|---|---|
 | HTML files | kebab-case | `countries-page.html` |
 | CSS files | kebab-case | `countries-page.css` |
-| CSS classes | kebab-case | `.country-card` |
+| CSS classes | kebab-case | `country-card` |
 | HTML IDs | kebab-case | `country-list` |
  
 CSS class names should describe the component or element they represent rather than its visual appearance alone.
