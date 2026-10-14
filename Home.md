@@ -14,8 +14,10 @@ This project is commandited by **PlanetPulse** a startup company specialized in 
 | [Definition‐of‐Ready‐and‐Done](Definition‐of‐Ready‐and‐Done) | |
 | [Estimation](Estimation) | |
 | [Design-documentation](Design-Documentation) | |
-| [Team-workflow](Team-Workflow) | |
-| [Test-strategy](Test-Strategy) | |
+| [Architecture-and-Naming-Conventions](Architecture-and-Naming-Conventions) | |
+| [Team-workflow](Team-workflow) | |
+| [Test-strategy](Test-strategy) | |
+| [Database-analyze](Database-analyze) | |
  
 ## Team and contacts
  
