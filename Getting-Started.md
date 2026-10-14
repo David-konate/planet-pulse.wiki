@@ -29,9 +29,9 @@ idea64.exe .
 
 | Variable | Purpose | Where to get it |
 |----------|---------|-----------------|
-| apirc-token | Token API to get the countries | [[API COUNTRIES](https://restcountries.com/apis/countries)] |
-| psql-user | user connexion for the localhost and for the deployment | You must know it from your psql ! |
-| psql-password | password connexion for the localhost and for the deployment | You must know it from your psql ! |
+| APIRC-TOKEN | Token API to get the countries | [[API COUNTRIES](https://restcountries.com/apis/countries)] |
+| PSQL-USER | user connexion for the localhost and for the deployment | You must know it from your psql ! |
+| PSQL-PASSWORD | password connexion for the localhost and for the deployment | You must know it from your psql ! |
  
 <!----- ## Common problems
  
