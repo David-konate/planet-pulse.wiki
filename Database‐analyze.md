@@ -110,7 +110,7 @@ Before designing the model, the 254 countries returned by the REST Countries API
  
 The region was moved out of the countries table precisely to remove the transitive dependency country -> subregion -> region.
  
-### Physical data model (MPD)
+### Generated physical data model (MPD)
  
 
 ````sql
