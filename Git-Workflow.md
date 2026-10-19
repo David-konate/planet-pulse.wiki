@@ -102,3 +102,35 @@ All changes must be merged via a Pull Request into developp.
 - Never commit secrets or generated files
 - Never rewrite shared history
 - Pull before you push.
+
+## Pull request template
+
+Copy this template into the description of your Pull Request:
+
+```markdown
+## Issue
+
+Related issue: #<issue-number>
+
+## What
+
+-
+
+## Why
+
+-
+
+## How to test (faculative)
+
+1.
+2.
+
+Expected result:
+
+## Checklist (faculative)
+
+- [ ] The branch follows `feature/<ticket>-<short-name>` and targets `develop`
+- [ ] The project runs locally without errors
+- [ ] No secrets or sensitive files are committed (`.env`, API keys)
+- [ ] 2 reviewers are requested
+```
