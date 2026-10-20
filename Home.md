@@ -28,3 +28,4 @@ This project is commandited by **PlanetPulse** a startup company specialized in 
 | Samba Sissoko | Developper | | 
 | Hélène Tan | Developper | | 
 | Dominga Tasayco Chavesta | Developper | |
+| Frank Marshall | Developper Junior| |
