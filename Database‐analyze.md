@@ -156,6 +156,9 @@ CREATE TABLE t_countries(
 | `t_countries` | `subregion` | `subregion` | VARCHAR(30) | FK, NOT NULL | Subregion the country is located in | 1,1 cardinality |
 
 
+
+
+
 # Design: Add Indicator Values
 
 Data model of the ticket "add indicator values": for a country and a year, the user records up to four environmental indicators.
