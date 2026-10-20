@@ -77,6 +77,10 @@ The development team should apply these guidelines consistently across the appli
 
 <img width="404" height="109" alt="header" src="https://github.com/user-attachments/assets/a7f5ff67-744d-4540-9ebc-92f14799192f" />
 
+ ### Import Countries button
+
+<img width="404" height="109" alt="import-countries" src="https://i77.servimg.com/u/f77/19/56/54/71/import10.png" />
+
  ### List of Countries
 <img width="350" height="352" alt="List-of-countries (2)" src="https://github.com/user-attachments/assets/b35585c3-1dd8-40f0-b8ba-fe182e07d3e5" />
 
