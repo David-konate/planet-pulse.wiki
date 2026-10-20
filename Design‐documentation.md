@@ -8,7 +8,7 @@ We design one feature at a time, after the PO confirms the rules and before any 
 
 | Ticket | Rules confirmed | Zoning/Wireframe | Dictionary | MCD | MLD | Approved |
 |---|---|---|---|---|---|---|
-| Import countries | TODO | TODO | TODO | TODO | TODO | TODO |
+| Import countries | DONE | DONE | DONE | DONE | DONE | DONE |
 | Create monitoring note | TODO | TODO | TODO | TODO | TODO | TODO |
 | Add indicator values | TODO | TODO | TODO | TODO | TODO | TODO |
 
