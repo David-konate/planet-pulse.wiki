@@ -129,7 +129,7 @@ CREATE TABLE t_subregions(
 CREATE TABLE t_countries(
    iso_code_alpha_2 CHAR(2),
    country_name VARCHAR(50) NOT NULL,
-   flag_url VARCHAR(45) NOT NULL,
+   flag_url VARCHAR(50) NOT NULL,
    area_kilometers DECIMAL(10,2) NOT NULL CHECK (area_kilometers > 0),
    population INT NOT NULL CHECK (population > 0),
    subregion VARCHAR(30) NOT NULL,
