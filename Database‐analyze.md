@@ -181,7 +181,11 @@ Data model of the ticket "add indicator values": for a country and a year, the u
 
 ## 2. MCD (conceptual model)
 
+
+
 <img width="525" height="526" alt="mcd-indicateur" src="https://github.com/user-attachments/assets/ff91ea76-e4e5-4a08-af5e-6245f106d63b" />
+
+
 
 
 | Element | Description |
@@ -198,9 +202,12 @@ The MCD has no technical element (no type, no constraint, no technical id).
 
 ## 3. MLD (relational model)
 
-> 
+
+
 <img width="532" height="526" alt="mld-indicateur" src="https://github.com/user-attachments/assets/61541265-d4a0-436c-b298-5d7786aaa4a6" />
- />
+ 
+
+
 
 
 Legend: **bold** = primary key, `#` = foreign key.
