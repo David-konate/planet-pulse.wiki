@@ -13,6 +13,12 @@
   - [Logical data model (MLD-R)](#logical-data-model-mld-r)
   - [Physical data model (MPD)](#physical-data-model-mpd)
   - [Data dictionary](#data-dictionary)
+- [Design add indicator values](#design-add-indicator-values)
+  - [Business rules used](#1-business-rules-used)
+  - [Conceptual data model (MCD)](#2-mcd-conceptual-model)
+  - [Logical data model (MLD)](#3-mld-relational-model)
+  - [Normal forms](#4-normal-forms)
+  - [DDL SQL Script](#5-ddl-sql-script)
 ---
  
 ## Shared conventions
