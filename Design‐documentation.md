@@ -11,7 +11,7 @@ We design one feature at a time, after the PO confirms the rules and before any 
 | Import countries | DONE | DONE | DONE | DONE | DONE | DONE |
 | List countries | DONE | DONE | X | X | X | DONE |
 | Create monitoring note | DONE | DONE | X | DONE | DONE | DONE |
-| Add indicator values | DONE | DONE | x | DONE | DONE | DONE |
+| Add indicator values | DONE | DONE | DONE | DONE | DONE | DONE |
 | Add target values | DONE | DONE | X | DONE | DONE | DONE |
 
 #  Graphic Design Guidelines
