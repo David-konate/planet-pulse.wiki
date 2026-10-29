@@ -6,12 +6,12 @@
 
 | langage/software | Version | Where to get it |
 |----------|---------|-----------------|
- | Java | 25 | |
- | Intellij | 2026.1.4 | | 
- | PostgreSQL | 18 | |
- | Studio visual code | 1.140 | |
- | Postman | 12.31.2 | |
- | Looping | 4.1 | |
+ | Java | 25 | [here](https://www.oracle.com/java/technologies/downloads/#java25) |
+ | Intellij | 2026.1.4 | [here](https://www.jetbrains.com/idea/download/?section=windows) | 
+ | PostgreSQL | 18 | [here](https://www.postgresql.org/download/) |
+ | Studio visual code | 1.140 | [here](https://code.visualstudio.com/download) |
+ | Postman | 12.31.2 | [here](https://www.postman.com/downloads/) |
+ | Looping | 4.1 | [here](https://www.looping.net/) |
 
 ## Stack
 
@@ -31,8 +31,8 @@
 | Code, issues, board, pull requests, wiki | GitHub | Required |
 | API tests | Postman | Required |
 | Database design | Looping | Required |
-| UI design | TODO (one tool for everyone) | Required |
-| IDE | TODO | Chosen |
+| UI design | Excalidraw | Required |
+| IDE | VSC and Intellij | Chosen |
 
 ## How it fits together
 
