@@ -334,8 +334,7 @@ Data model of the ticket "create monitoring note": a user can create a monitorin
 
 ## 3. MLD 
 
-<img width="284" height="193" alt="MLD notes " src="https://github.com/user-attachments/assets/1e3159c9-a379-46e0-bc40-8094fcac7ec7" />
-
+<img width="255" height="220" alt="Notesmld" src="https://github.com/user-attachments/assets/71260cd8-8698-418f-ae2e-d8b29cd57936" />
 
 | Table | Primary key | Foreign key | Other columns |
 |---|---|---|---|
@@ -380,3 +379,4 @@ CREATE TABLE t_notes (
 | `t_notes` | `id_country` | `countryId` | INT | FK, NOT NULL | Identifier of the country associated with the note | A note must belong to exactly one country |
 | `t_notes` | `note_title` | `noteTitle` | VARCHAR(255) | NOT NULL | Title of the monitoring note | Maximum length defined by the business rule |
 | `t_notes` | `note_content` | `noteContent` | VARCHAR(10000) | NOT NULL | Content of the monitoring note | Maximum length defined by the business rule |
+
