@@ -356,7 +356,7 @@ Entities → tables, properties → columns, identifiers → primary keys, relat
 
 Run it **after** `t_countries`.
 
-File: `database/notes/01_create_t_notes.sql`
+File: `database/notes/01-create-table-notes-ddl.sql`
 
 ```sql
 CREATE TABLE t_notes (
