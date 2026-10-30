@@ -297,3 +297,77 @@ CREATE TABLE t_indicators
 
  
  ---
+
+# Design: Create Monitoring Note
+
+Data model of the ticket "create monitoring note": a user can create a monitoring note associated with a country.
+
+## 1. Business rules used
+
+- A monitoring note must be associated with exactly one country.
+- A country can have zero or several monitoring notes.
+- Each note has a mandatory title, a date and content.
+- The title cannot exceed 255 characters.
+- The content cannot exceed 10,000 characters.
+- The note date defaults to the current date but can be manually changed by the user.
+- Each note has a unique timestamp generated automatically by the backend.
+- The timestamp is a technical identifier and is not visible or editable by the user.
+
+## 2. MCD (conceptual model)
+
+<img width="494" height="322" alt="MCD notes" src="https://github.com/user-attachments/assets/44729292-9ac2-4b6d-b187-9d62d215e561" />
+
+**Entities**
+
+| Entity | Identifier | Properties |
+|---|---|---|
+| NOTE | timestamp | title, date, content |
+| COUNTRY | ISO code | / |
+
+**Relationships and cardinalities**
+
+| Relationship | Cardinalities | Reading | Evidence |
+|---|---|---|---|
+| COUNTRY - RELATE - NOTE | 0,n / 1,1 | A country can have zero or several notes. Each note belongs to exactly one country. | Business rule |
+
+The MCD represents the business concepts and their relationships. It does not contain technical details such as SQL data types or constraints.
+
+## 3. MLD 
+
+<img width="284" height="193" alt="MLD notes " src="https://github.com/user-attachments/assets/1e3159c9-a379-46e0-bc40-8094fcac7ec7" />
+
+
+| Table | Primary key | Foreign key | Other columns |
+|---|---|---|---|
+| `t_notes` | `note_timestamp` | `id_country` → `t_countries(id_country)` | `note_title`, `note_content` |
+
+**Transformation rules applied:**
+
+Entities → tables, properties → columns, identifiers → primary keys, relationships → foreign keys.
+
+## 4. Normal forms
+
+| Form | Check | Result |
+|---|---|---|
+| 1NF | Every attribute contains one atomic value. | `t_notes` |
+| 2NF | The primary key is a single column, so no partial dependency is possible. | `t_notes` |
+| 3NF | No non-key attribute depends on another non-key attribute. | `t_notes` |
+
+## 5. DDL (SQL script)
+
+Run it **after** `t_countries`.
+
+File: `database/notes/01_create_t_notes.sql`
+
+```sql
+CREATE TABLE t_notes (
+    note_timestamp TIMESTAMP NOT NULL PRIMARY KEY,
+    id_country INT NOT NULL,
+    note_title VARCHAR(255) NOT NULL,
+    note_content VARCHAR(10000) NOT NULL,
+
+    CONSTRAINT fk_t_note_country
+        FOREIGN KEY (id_country)
+        REFERENCES t_countries (id_country)
+);
+
