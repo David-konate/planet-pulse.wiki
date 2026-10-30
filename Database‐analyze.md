@@ -315,9 +315,10 @@ Data model of the ticket "create monitoring note": a user can create a monitorin
 
 ## 2. MCD (conceptual model)
 
-<img width="494" height="322" alt="MCD notes" src="https://github.com/user-attachments/assets/44729292-9ac2-4b6d-b187-9d62d215e561" />
+<img width="308" height="409" alt="MCDnotes" src="https://github.com/user-attachments/assets/faa47e92-7c78-4891-a105-e8781f6f7cc3"/>
 
 **Entities**
+
 
 | Entity | Identifier | Properties |
 |---|---|---|
