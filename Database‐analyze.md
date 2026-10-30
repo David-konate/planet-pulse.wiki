@@ -332,7 +332,7 @@ Data model of the ticket "create monitoring note": a user can create a monitorin
 | COUNTRY - RELATE - NOTE | 0,n / 1,1 | A country can have zero or several notes. Each note belongs to exactly one country. | Business rule |
 
 
-## 3. MLD 
+## 3. MLD (relational model)
 
 <img width="255" height="220" alt="Notesmld" src="https://github.com/user-attachments/assets/71260cd8-8698-418f-ae2e-d8b29cd57936" />
 
