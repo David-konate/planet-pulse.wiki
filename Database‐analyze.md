@@ -315,12 +315,15 @@ Data model of the ticket "create monitoring note": a user can create a monitorin
 
 ## 2. MCD (conceptual model)
 
-<img width="308" height="409" alt="MCDnotes" src="https://github.com/user-attachments/assets/faa47e92-7c78-4891-a105-e8781f6f7cc3"/>
+
+<img width="522" height="293" alt="NotesMCD" src="https://github.com/user-attachments/assets/98e3372c-e0d5-490e-9b29-883e05c70f2a" />
 
 **Entities**
 
 
 | Entity | Identifier | Properties |
+
+
 |---|---|---|
 | NOTE | timestamp | title, date, content |
 | COUNTRY | ISO code | / |
@@ -334,7 +337,7 @@ Data model of the ticket "create monitoring note": a user can create a monitorin
 
 ## 3. MLD (relational model)
 
-<img width="522" height="293" alt="NotesMCD" src="https://github.com/user-attachments/assets/98e3372c-e0d5-490e-9b29-883e05c70f2a" />
+<img width="224" height="193" alt="NotesMLD" src="https://github.com/user-attachments/assets/24dea9ea-d607-402c-9553-c851018f1704" />
 
 | Table | Primary key | Foreign key | Other columns |
 |---|---|---|---|
