@@ -334,7 +334,7 @@ Data model of the ticket "create monitoring note": a user can create a monitorin
 
 ## 3. MLD (relational model)
 
-<img width="255" height="220" alt="Notesmld" src="https://github.com/user-attachments/assets/71260cd8-8698-418f-ae2e-d8b29cd57936" />
+<img width="522" height="293" alt="NotesMCD" src="https://github.com/user-attachments/assets/98e3372c-e0d5-490e-9b29-883e05c70f2a" />
 
 | Table | Primary key | Foreign key | Other columns |
 |---|---|---|---|
