@@ -330,7 +330,6 @@ Data model of the ticket "create monitoring note": a user can create a monitorin
 |---|---|---|---|
 | COUNTRY - RELATE - NOTE | 0,n / 1,1 | A country can have zero or several notes. Each note belongs to exactly one country. | Business rule |
 
-The MCD represents the business concepts and their relationships. It does not contain technical details such as SQL data types or constraints.
 
 ## 3. MLD 
 
@@ -370,6 +369,7 @@ CREATE TABLE t_notes (
         FOREIGN KEY (id_country)
         REFERENCES t_countries (id_country)
 );
+```
 
 ## 6. Data dictionary
 
