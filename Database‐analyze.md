@@ -322,8 +322,6 @@ Data model of the ticket "create monitoring note": a user can create a monitorin
 
 
 | Entity | Identifier | Properties |
-
-
 |---|---|---|
 | NOTE | timestamp | title, date, content |
 | COUNTRY | ISO code | / |
